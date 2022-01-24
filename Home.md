@@ -7,3 +7,4 @@ Welcome to the Repo-07 wiki!
 
 # 03. [Problem Definition](https://github.com/Q-Division-2021-2022/Repo-05/wiki/3.PROBLEM-DEFINITION)
 
+# 04. [Functions](https://github.com/Q-Division-2021-2022/Repo-07/wiki/4.-CONCEPT-GENERATION) 
