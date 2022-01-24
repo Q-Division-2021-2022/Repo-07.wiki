@@ -7,6 +7,6 @@ Welcome to the Repo-07 wiki!
 
 # 03. [PROBLEM DEFINITION](https://github.com/Q-Division-2021-2022/Repo-07/wiki/3.-PROBLEM-DEFINITION)
 
-# 04. [FUNCTIONS](https://github.com/Q-Division-2021-2022/Repo-07/wiki/4.-CONCEPT-GENERATION) 
+# 04. [CONCEPT GENERATION](https://github.com/Q-Division-2021-2022/Repo-07/wiki/4.-CONCEPT-GENERATION)
 
 # 05. [CONCEPT EVALUATION AND PRODUCT ARCHITECTURE.](https://github.com/Q-Division-2021-2022/Repo-07/wiki/5.CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE)
