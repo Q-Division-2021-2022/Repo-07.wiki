@@ -1,1 +1,0 @@
-Images of sprint 1
